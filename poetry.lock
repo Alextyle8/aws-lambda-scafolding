@@ -313,20 +313,20 @@ typeguard = ">=2.13.3,<4.3.0"
 
 [[package]]
 name = "cdk-nag"
-version = "2.35.88"
+version = "2.36.50"
 description = "Check CDK v2 applications for best practices using a combination on available rule packs."
 optional = false
 python-versions = "~=3.9"
 groups = ["dev"]
 files = [
-    {file = "cdk_nag-2.35.88-py3-none-any.whl", hash = "sha256:79339cbf68a35471b3dc3c9a1cb36eef7861081c6b88f8dae030f01c2f673251"},
-    {file = "cdk_nag-2.35.88.tar.gz", hash = "sha256:2d9d064fa70e2a9bf66f90f7bc49e750d337d5bf754a6b10eea2e4eb3bfcded7"},
+    {file = "cdk_nag-2.36.50-py3-none-any.whl", hash = "sha256:ed51839639594da1fc5901b3d150a974e2375c25f9778fc9cf9b00a94196dbfd"},
+    {file = "cdk_nag-2.36.50.tar.gz", hash = "sha256:ba14629895d4d25e45a4c8c32f7f1cea696cab0d71ad785166cf39eac740ee95"},
 ]
 
 [package.dependencies]
 aws-cdk-lib = ">=2.156.0,<3.0.0"
 constructs = ">=10.0.5,<11.0.0"
-jsii = ">=1.111.0,<2.0.0"
+jsii = ">=1.113.0,<2.0.0"
 publication = ">=0.0.3"
 typeguard = ">=2.13.3,<4.3.0"
 
@@ -788,24 +788,24 @@ files = [
 
 [[package]]
 name = "jsii"
-version = "1.111.0"
+version = "1.113.0"
 description = "Python client for jsii runtime"
 optional = false
 python-versions = "~=3.9"
 groups = ["dev"]
 files = [
-    {file = "jsii-1.111.0-py3-none-any.whl", hash = "sha256:3084e31173e73d2eefee678c8ee31aa49428830509043057a421a4c0dde94434"},
-    {file = "jsii-1.111.0.tar.gz", hash = "sha256:db523ab9b6575c84d6ed8779cdbdc739abd48a7cb0723b66beb84c1a9dc31c7c"},
+    {file = "jsii-1.113.0-py3-none-any.whl", hash = "sha256:62377c651554234ea945693f7c03cb96a969ba425a686950c88d43b0d4d76b07"},
+    {file = "jsii-1.113.0.tar.gz", hash = "sha256:2dedea9d6006af53467a7a67f1d35a56ab3f75a3d6ed4b4536fffc3e1d1fe476"},
 ]
 
 [package.dependencies]
 attrs = ">=21.2,<26.0"
-cattrs = ">=1.8,<24.2"
-importlib-resources = ">=5.2.0"
+cattrs = ">=1.8,<25.2"
+importlib_resources = ">=5.2.0"
 publication = ">=0.0.3"
 python-dateutil = "*"
 typeguard = ">=2.13.3,<4.5.0"
-typing-extensions = ">=3.8,<5.0"
+typing_extensions = ">=3.8,<5.0"
 
 [[package]]
 name = "mando"
